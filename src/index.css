@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #f6f5f0;
+    --bg-surface: #ffffff;
+    --ink-primary: #111111;
+    --ink-muted: #6e6d68;
+    --hairline: #dfddd6;
+    --accent-swiss: #ff3b1d;
+  }
+
+  .dark {
+    --bg-canvas: #0d0d0d;
+    --bg-surface: #151515;
+    --ink-primary: #f3f2ee;
+    --ink-muted: #8c8b85;
+    --hairline: #262626;
+    --accent-swiss: #ff4f33;
+  }
+
+  body {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    letter-spacing: -0.01em;
+  }
+
+  .font-editorial {
+    font-family: 'Newsreader', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono-time {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Crisp Swiss hairline utilities */
+.swiss-rule-t {
+  border-top: 1px solid var(--hairline);
+}
+.swiss-rule-b {
+  border-bottom: 1px solid var(--hairline);
+}
+.swiss-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--hairline);
+}

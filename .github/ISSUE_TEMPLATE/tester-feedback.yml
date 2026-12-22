@@ -1,0 +1,36 @@
+name: Beta Tester Feedback
+description: Share quick thoughts, confusing moments, or bugs while testing DeepBlock
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing **DeepBlock**! Short, honest notes help a ton — fill in only what applies.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What felt confusing, broke, or worked great?
+      placeholder: e.g., "Signed in with Google and created a 45m Focus block, wished I could..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How were you using DeepBlock?
+      options:
+        - Signed in with Google Calendar
+        - Local / offline mode (not signed in)
+        - Trying to sign in
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Browser & Device (optional)
+      placeholder: e.g., Chrome on Mac, Safari on iPhone
+    validations:
+      required: false
